@@ -463,6 +463,10 @@ CANbus tools:
 - [Linux Device Drivers](https://elinux.org/Linux_Device_Drivers) - [book website](http://shop.oreilly.com/product/9780596005900.do), [free only version](https://lwn.net/Kernel/LDD3/).
 - [Linux Device Drivers Development: Develop customized drivers for embedded Linux](https://www.packtpub.com/networking-and-servers/linux-device-drivers-development).
 
+
+### Testing Tools
+
+- [EasyMock](https://github.com/lcarlier/EasyMock) - simplify unit-testing of kernel components and drivers see: [Driver exampe](https://github.com/lcarlier/simpleFifoKernelDriver)
 ### Heterogenous Processing
 Concerns DSP/CPU/MCU-to-MCU/CPU/DSP type communication between heterogenous cores, where 'DSP' can also be FPGA logic.
 
