@@ -252,6 +252,8 @@ Linux-specific development tools.
 ## Kernel patches
 
 - [PREEMPT_RT patch](https://rt.wiki.kernel.org/index.php/Main_Page) - "Controlling a laser with Linux is crazy, but everyone in this room is crazy in his own way. So if you want to use Linux to control an industrial welding laser, I have no problem with you using PREEMPT_RT." -- Linus Torvalds.
+- [KMorph](https://github.com/multikernel/kmorph) - Run different kernels on same machine, no containers involved! (e.g. on-the-fly update&takeover)
+
 
 ## Kernel modules
 
