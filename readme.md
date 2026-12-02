@@ -339,6 +339,7 @@ Mostly QualComm SoCs in Chromebooks and PCs.
 
 ### Kernel-Development Tools
 - [Review-Prompts](https://github.com/masoncl/review-prompts) - Review kernel patches semi-automatically using chatprompts.
+- [Kconfirm](https://github.com/julianbraha/kconfirm) - static check of Kconfig file-hierarchy (Linux-config, Buildroot, Yocto +++)
 
 
 ### SSH-Tools 
