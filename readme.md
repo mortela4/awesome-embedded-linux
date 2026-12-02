@@ -370,6 +370,7 @@ Mostly QualComm SoCs in Chromebooks and PCs.
 
 #### System Monitoring
 - [glance](https://nicolargo.github.io/glances/) - 'all-in-one' sysinfo tool w. CLI and web-dashboard, written in Python
+- [Perfetto](https://perfetto.dev/) - The very best tracing&monitoring tool for both (ARM-)Linux and Android.
 
 #### Remote Access
 - [FreeRDP](https://github.com/FreeRDP) - opensource, multiplatform RDP server and client(s).
